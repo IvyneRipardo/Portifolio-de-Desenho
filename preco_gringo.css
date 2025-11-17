@@ -1,0 +1,108 @@
+/* Reset global */
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+/* Fonte personalizada */
+@import url('https://fonts.googleapis.com/css2?family=Victor+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+@font-face {
+    font-family: "Victor Mono", monospace;
+    src: url('https://fonts.googleapis.com/css2?family=Victor+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+}
+
+/* HTML e Body configurados para ocupar toda a tela */
+html,
+body {
+    height: 100vh;
+    background-color: #18688B;
+    font-family: "Victor Mono", monospace;
+    display: flex;
+    flex-direction: column;
+    color: white;
+}
+
+#titulo {
+    padding-top: 10px;
+    text-align: center;
+    border-top: solid white 1px;
+    margin-top: 50px;
+    font-family: "Victor Mono", monospace;
+    letter-spacing: 10pt;
+}
+
+/* Navegação */
+nav {
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+}
+
+/* Lista de navegação */
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: 1vh;
+    list-style-type: none;
+    border-top: solid white 1px;
+    padding: 30px 85px 0 80px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Itens da lista */
+li {
+    display: flex;
+    align-items: center;
+}
+
+
+/* Links de navegação */
+.opc_nav {
+    text-decoration: none;
+    color: white;
+    font-size: 14pt;
+    border: white solid 1px;
+    border-radius: 30px;
+    padding: 5px 30px 5px 30px;
+}
+
+.opc_nav:hover {
+    background-color: #185f7e;
+}
+
+/* Imagem de perfil */
+picture {
+    justify-content: center;
+}
+
+/* main */
+#main {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#nome {
+    letter-spacing: 5pt;
+    margin-top: 30px;
+    color: white;
+    font-family: "Victor Mono", monospace;
+    font-size: 24pt;
+}
+
+
+/* Rodapé */
+footer {
+    font-size: 10pt;
+    text-align: center;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+footer a {
+    color: #12394b;
+    text-decoration: none;
+}

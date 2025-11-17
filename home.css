@@ -1,0 +1,110 @@
+/* Reset global */
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+/* Fonte personalizada */
+@import url('https://fonts.googleapis.com/css2?family=Victor+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+/* HTML e Body configurados para ocupar toda a tela */
+html, body {
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: #FFCF6B;
+  font-family: "Victor Mono", monospace;
+  display: flex;
+  flex-direction: column;
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+/* Navegação */
+nav {
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+/* Lista de navegação */
+ul {
+  display: flex;
+  flex-direction: row;
+  gap: 1vh;
+  list-style-type: none;
+  border-top: solid black 1px;
+  padding: 30px 85px 0 80px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Itens da lista */
+li {
+  display: flex;
+  align-items: center;
+}
+
+/* Links de navegação */
+.opc_nav {
+  text-decoration: none;
+  color: black;
+  font-size: 14pt;
+  border: black solid 1px;
+  border-radius: 30px;
+  padding: 5px 30px 5px 30px;
+}
+
+.opc_nav:hover {
+  background-color: #dfb459;
+}
+
+/* Imagem de perfil */
+picture {
+  display: flex;
+  justify-content: center;
+}
+
+img {
+  border-bottom: solid black 1px;
+}
+
+/* Perfil */
+#perfil {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#nome {
+  letter-spacing: 5pt;
+  margin-top: 20px;
+}
+
+#desc_nome {
+  font-size: 10pt;
+}
+
+#linguas{
+  padding: 10px;
+  font-size: 10pt;
+}
+
+/* Rodapé */
+footer {
+  font-size: 10pt;
+  text-align: center;
+  margin-top: auto;
+  padding-top: 10vh;
+}
+
+footer a {
+  color: #352b16;
+  text-decoration: none;
+}
